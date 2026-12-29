@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Det ønskede repository eller pull request blev ikke fundet.",
     "GITHUB_API_ERROR": "Kunne ikke forbinde til GitHub. Prøv igen.",
     "CLAUDE_API_ERROR": "AI-gennemgangstjenesten er ikke tilgængelig lige nu. Prøv igen.",
+    "TILVAR_API_ERROR": "AI-gennemgangstjenesten er ikke tilgængelig lige nu. Prøv igen.",
     "CLAUDE_INVALID_RESPONSE": "AI-gennemgangen returnerede ikke et gyldigt resultat. Prøv igen.",
     "DIFF_TOO_LARGE": "Denne pull request er for stor til at blive gennemgået.",
     "DIFF_EMPTY": "Ingen kodeændringer til gennemgang blev fundet i denne pull request.",

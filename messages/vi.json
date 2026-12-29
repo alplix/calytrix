@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Không tìm thấy repository hoặc pull request được yêu cầu.",
     "GITHUB_API_ERROR": "Không thể kết nối tới GitHub. Vui lòng thử lại.",
     "CLAUDE_API_ERROR": "Dịch vụ đánh giá AI hiện không khả dụng. Vui lòng thử lại.",
+    "TILVAR_API_ERROR": "Dịch vụ đánh giá AI hiện không khả dụng. Vui lòng thử lại.",
     "CLAUDE_INVALID_RESPONSE": "Đánh giá AI không trả về kết quả hợp lệ. Vui lòng thử lại.",
     "DIFF_TOO_LARGE": "Pull request này quá lớn để đánh giá.",
     "DIFF_EMPTY": "Không tìm thấy thay đổi mã nguồn nào có thể đánh giá trong pull request này.",

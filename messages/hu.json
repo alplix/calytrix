@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "A kért repository vagy pull request nem található.",
     "GITHUB_API_ERROR": "Nem sikerült kapcsolódni a GitHubhoz. Próbálja újra.",
     "CLAUDE_API_ERROR": "Az AI ellenőrző szolgáltatás jelenleg nem elérhető. Próbálja újra.",
+    "TILVAR_API_ERROR": "Az AI ellenőrző szolgáltatás jelenleg nem elérhető. Próbálja újra.",
     "CLAUDE_INVALID_RESPONSE": "Az AI ellenőrzés nem adott érvényes eredményt. Próbálja újra.",
     "DIFF_TOO_LARGE": "Ez a pull request túl nagy az ellenőrzéshez.",
     "DIFF_EMPTY": "Ebben a pull requestben nem található ellenőrizhető kódváltoztatás.",

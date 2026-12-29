@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Repository-ul sau pull request-ul solicitat nu a fost găsit.",
     "GITHUB_API_ERROR": "Nu s-a putut contacta GitHub. Încearcă din nou.",
     "CLAUDE_API_ERROR": "Serviciul de analiză AI nu este disponibil momentan. Încearcă din nou.",
+    "TILVAR_API_ERROR": "Serviciul de analiză AI nu este disponibil momentan. Încearcă din nou.",
     "CLAUDE_INVALID_RESPONSE": "Analiza AI nu a returnat un rezultat valid. Încearcă din nou.",
     "DIFF_TOO_LARGE": "Acest pull request este prea mare pentru a fi analizat.",
     "DIFF_EMPTY": "Nu s-au găsit modificări de cod care pot fi analizate în acest pull request.",

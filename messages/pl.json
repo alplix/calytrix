@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Nie znaleziono żądanego repozytorium lub pull requesta.",
     "GITHUB_API_ERROR": "Nie udało się połączyć z GitHub. Spróbuj ponownie.",
     "CLAUDE_API_ERROR": "Usługa przeglądu AI jest obecnie niedostępna. Spróbuj ponownie.",
+    "TILVAR_API_ERROR": "Usługa przeglądu AI jest obecnie niedostępna. Spróbuj ponownie.",
     "CLAUDE_INVALID_RESPONSE": "Przegląd AI nie zwrócił prawidłowego wyniku. Spróbuj ponownie.",
     "DIFF_TOO_LARGE": "Ten pull request jest zbyt duży do przeglądu.",
     "DIFF_EMPTY": "Nie znaleziono zmian kodu możliwych do przejrzenia w tym pull requeście.",

@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "De opgevraagde repository of pull request is niet gevonden.",
     "GITHUB_API_ERROR": "Kan geen verbinding maken met GitHub. Probeer het opnieuw.",
     "CLAUDE_API_ERROR": "De AI-reviewservice is momenteel niet beschikbaar. Probeer het opnieuw.",
+    "TILVAR_API_ERROR": "De AI-reviewservice is momenteel niet beschikbaar. Probeer het opnieuw.",
     "CLAUDE_INVALID_RESPONSE": "De AI-review gaf geen geldig resultaat. Probeer het opnieuw.",
     "DIFF_TOO_LARGE": "Deze pull request is te groot om te beoordelen.",
     "DIFF_EMPTY": "Er zijn geen te beoordelen codewijzigingen gevonden in deze pull request.",

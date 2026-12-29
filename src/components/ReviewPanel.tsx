@@ -37,7 +37,7 @@ export function ReviewPanel({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ owner, repo, number, force }),
       });
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
       if (!res.ok) {
         setErrorCode(data.code ?? "UNKNOWN");
         return;

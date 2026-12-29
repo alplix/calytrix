@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "未找到请求的仓库或 Pull Request。",
     "GITHUB_API_ERROR": "无法连接到 GitHub，请重试。",
     "CLAUDE_API_ERROR": "AI 审查服务当前不可用，请重试。",
+    "TILVAR_API_ERROR": "AI 审查服务当前不可用，请重试。",
     "CLAUDE_INVALID_RESPONSE": "AI 审查未返回有效结果，请重试。",
     "DIFF_TOO_LARGE": "此 Pull Request 过大，无法审查。",
     "DIFF_EMPTY": "在此 Pull Request 中未找到可审查的代码更改。",

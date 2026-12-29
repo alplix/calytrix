@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Prašoma saugykla arba pull request nerasti.",
     "GITHUB_API_ERROR": "Nepavyko prisijungti prie GitHub. Bandykite dar kartą.",
     "CLAUDE_API_ERROR": "DI peržiūros paslauga šiuo metu nepasiekiama. Bandykite dar kartą.",
+    "TILVAR_API_ERROR": "DI peržiūros paslauga šiuo metu nepasiekiama. Bandykite dar kartą.",
     "CLAUDE_INVALID_RESPONSE": "DI peržiūra negrąžino galiojančio rezultato. Bandykite dar kartą.",
     "DIFF_TOO_LARGE": "Šis pull request yra per didelis peržiūrai.",
     "DIFF_EMPTY": "Šiame pull request'e nerasta peržiūrimų kodo pakeitimų.",

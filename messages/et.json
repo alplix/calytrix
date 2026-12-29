@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Soovitud repositooriumi või pull requesti ei leitud.",
     "GITHUB_API_ERROR": "GitHubiga ei õnnestunud ühendust luua. Proovige uuesti.",
     "CLAUDE_API_ERROR": "AI ülevaatuse teenus pole hetkel saadaval. Proovige uuesti.",
+    "TILVAR_API_ERROR": "AI ülevaatuse teenus pole hetkel saadaval. Proovige uuesti.",
     "CLAUDE_INVALID_RESPONSE": "AI ülevaatus ei tagastanud kehtivat tulemust. Proovige uuesti.",
     "DIFF_TOO_LARGE": "See pull request on ülevaatamiseks liiga suur.",
     "DIFF_EMPTY": "Sellest pull requestist ei leitud ülevaadatavaid koodimuudatusi.",

@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "No se encontró el repositorio o pull request solicitado.",
     "GITHUB_API_ERROR": "No se pudo conectar con GitHub. Inténtalo de nuevo.",
     "CLAUDE_API_ERROR": "El servicio de revisión con IA no está disponible en este momento. Inténtalo de nuevo.",
+    "TILVAR_API_ERROR": "El servicio de revisión con IA no está disponible en este momento. Inténtalo de nuevo.",
     "CLAUDE_INVALID_RESPONSE": "La revisión con IA no devolvió un resultado válido. Inténtalo de nuevo.",
     "DIFF_TOO_LARGE": "Este pull request es demasiado grande para revisarlo.",
     "DIFF_EMPTY": "No se encontraron cambios de código revisables en este pull request.",

@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Požadovaný repozitář nebo pull request nebyl nalezen.",
     "GITHUB_API_ERROR": "Nepodařilo se spojit s GitHubem. Zkuste to znovu.",
     "CLAUDE_API_ERROR": "Služba AI kontroly je momentálně nedostupná. Zkuste to znovu.",
+    "TILVAR_API_ERROR": "Služba AI kontroly je momentálně nedostupná. Zkuste to znovu.",
     "CLAUDE_INVALID_RESPONSE": "AI kontrola nevrátila platný výsledek. Zkuste to znovu.",
     "DIFF_TOO_LARGE": "Tento pull request je na kontrolu příliš velký.",
     "DIFF_EMPTY": "V tomto pull requestu nebyly nalezeny žádné kontrolovatelné změny kódu.",

@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Das angeforderte Repository oder der Pull Request wurde nicht gefunden.",
     "GITHUB_API_ERROR": "GitHub konnte nicht erreicht werden. Bitte versuchen Sie es erneut.",
     "CLAUDE_API_ERROR": "Der KI-Review-Dienst ist derzeit nicht verfügbar. Bitte versuchen Sie es erneut.",
+    "TILVAR_API_ERROR": "Der KI-Review-Dienst ist derzeit nicht verfügbar. Bitte versuchen Sie es erneut.",
     "CLAUDE_INVALID_RESPONSE": "Das KI-Review lieferte kein gültiges Ergebnis. Bitte versuchen Sie es erneut.",
     "DIFF_TOO_LARGE": "Dieser Pull Request ist zu groß für eine Prüfung.",
     "DIFF_EMPTY": "In diesem Pull Request wurden keine überprüfbaren Codeänderungen gefunden.",

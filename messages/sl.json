@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Zahtevanega skladišča ali pull requesta ni bilo mogoče najti.",
     "GITHUB_API_ERROR": "Povezava z GitHub ni uspela. Poskusite znova.",
     "CLAUDE_API_ERROR": "Storitev AI pregleda trenutno ni na voljo. Poskusite znova.",
+    "TILVAR_API_ERROR": "Storitev AI pregleda trenutno ni na voljo. Poskusite znova.",
     "CLAUDE_INVALID_RESPONSE": "AI pregled ni vrnil veljavnega rezultata. Poskusite znova.",
     "DIFF_TOO_LARGE": "Ta pull request je prevelik za pregled.",
     "DIFF_EMPTY": "V tem pull requestu ni bilo najdenih sprememb kode za pregled.",

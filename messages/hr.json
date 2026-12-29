@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Traženi repozitorij ili pull request nije pronađen.",
     "GITHUB_API_ERROR": "Nije moguće povezati se s GitHubom. Pokušajte ponovno.",
     "CLAUDE_API_ERROR": "Usluga AI pregleda trenutno nije dostupna. Pokušajte ponovno.",
+    "TILVAR_API_ERROR": "Usluga AI pregleda trenutno nije dostupna. Pokušajte ponovno.",
     "CLAUDE_INVALID_RESPONSE": "AI pregled nije vratio valjan rezultat. Pokušajte ponovno.",
     "DIFF_TOO_LARGE": "Ovaj pull request je prevelik za pregled.",
     "DIFF_EMPTY": "U ovom pull requestu nisu pronađene promjene koda za pregled.",

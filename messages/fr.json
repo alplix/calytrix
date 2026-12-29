@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Le dépôt ou la pull request demandé est introuvable.",
     "GITHUB_API_ERROR": "Impossible de contacter GitHub. Veuillez réessayer.",
     "CLAUDE_API_ERROR": "Le service d'analyse IA est actuellement indisponible. Veuillez réessayer.",
+    "TILVAR_API_ERROR": "Le service d'analyse IA est actuellement indisponible. Veuillez réessayer.",
     "CLAUDE_INVALID_RESPONSE": "L'analyse IA n'a pas renvoyé de résultat valide. Veuillez réessayer.",
     "DIFF_TOO_LARGE": "Cette pull request est trop volumineuse pour être analysée.",
     "DIFF_EMPTY": "Aucune modification de code analysable n'a été trouvée dans cette pull request.",

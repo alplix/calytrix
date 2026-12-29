@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Pyydettyä repositoriota tai pull requestia ei löytynyt.",
     "GITHUB_API_ERROR": "GitHubiin ei saatu yhteyttä. Yritä uudelleen.",
     "CLAUDE_API_ERROR": "Tekoälyn tarkistuspalvelu ei ole juuri nyt käytettävissä. Yritä uudelleen.",
+    "TILVAR_API_ERROR": "Tekoälyn tarkistuspalvelu ei ole juuri nyt käytettävissä. Yritä uudelleen.",
     "CLAUDE_INVALID_RESPONSE": "Tekoälytarkistus ei palauttanut kelvollista tulosta. Yritä uudelleen.",
     "DIFF_TOO_LARGE": "Tämä pull request on liian suuri tarkistettavaksi.",
     "DIFF_EMPTY": "Tästä pull requestista ei löytynyt tarkistettavia koodimuutoksia.",

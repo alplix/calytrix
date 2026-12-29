@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "İstenen repository veya pull request bulunamadı.",
     "GITHUB_API_ERROR": "GitHub'a ulaşılamadı. Lütfen tekrar deneyin.",
     "CLAUDE_API_ERROR": "Yapay zeka inceleme servisine şu anda ulaşılamıyor. Lütfen tekrar deneyin.",
+    "TILVAR_API_ERROR": "Yapay zeka inceleme servisine şu anda ulaşılamıyor. Lütfen tekrar deneyin.",
     "CLAUDE_INVALID_RESPONSE": "Yapay zeka incelemesi geçerli bir sonuç döndürmedi. Lütfen tekrar deneyin.",
     "DIFF_TOO_LARGE": "Bu pull request incelemek için çok büyük.",
     "DIFF_EMPTY": "Bu pull request'te incelenecek bir kod değişikliği bulunamadı.",

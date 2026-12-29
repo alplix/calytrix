@@ -79,6 +79,7 @@
     "GITHUB_NOT_FOUND": "Pieprasītais repozitorijs vai pull requests netika atrasts.",
     "GITHUB_API_ERROR": "Neizdevās izveidot savienojumu ar GitHub. Mēģiniet vēlreiz.",
     "CLAUDE_API_ERROR": "AI pārbaudes pakalpojums pašlaik nav pieejams. Mēģiniet vēlreiz.",
+    "TILVAR_API_ERROR": "AI pārbaudes pakalpojums pašlaik nav pieejams. Mēģiniet vēlreiz.",
     "CLAUDE_INVALID_RESPONSE": "AI pārbaude neatgrieza derīgu rezultātu. Mēģiniet vēlreiz.",
     "DIFF_TOO_LARGE": "Šis pull requests ir pārāk liels, lai to pārbaudītu.",
     "DIFF_EMPTY": "Šajā pull requestā netika atrastas pārbaudāmas koda izmaiņas.",
